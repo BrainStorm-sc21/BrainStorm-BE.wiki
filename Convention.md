@@ -11,14 +11,15 @@
 ➕ | Add | 새로운 기능 추가
 🔨 | Update | 기능 업데이트
 🐛 | Fix | 버그 수정
-💄 | Style | 코드 formatting, 세미콜론 누락, 코드 자체의 변경이 없는 경우
 ♻️ | Refactor | 코드 리팩토링
 ✅ | Test | 테스트 코드, 리팩토링 테스트 코드 추가
 👷 | Chore | 패키지 매니저 수정, 그 외 기타 수정 ex) .gitignore
 💡 | Comment | 필요한 주석 추가 및 변경
 🚚 | Rename | 파일 또는 폴더 명을 수정하거나 옮기는 작업
 ➖ | Remove | 코드 및 파일 삭제
-
+🙈 | Fix gitignore file | .gitignore 파일 수정
+💚 | Fix CI Build | CI pipeline 수정
+🚧 | In progress | 진행중인 사항 중간 커밋
 
 </li>
 </ul>
@@ -38,27 +39,32 @@
 <br/>
 <h1>🖤 Code convention</h1>
 
-<h3>1. Class, Enum, Typedef, Type name은 UpperCamelCase로 작성합니다.</h3>
-<h3>2. 변수, 상수, 매개변수 name은 LowCamelCase로 작성합니다.</h3>
-<h3>3. library prefix 는 lowercase_with_underscores 로 작성합니다.</h3>
-<h3>4. 위젯은 화면 단위로 나누어 구현합니다.</h3>
-<h3>5. 가독성을 위해 한 줄에 하나의 문장만 작성합니다. </h3>
-<h3>6. 주석은 설명하려는 구문에 맞춰 들여쓰기 합니다. </h3>
+<h2>Code layout</h2>
+<h3>1. 자바 코드의 첫 번째 줄에 package name 을 작성하고, 그 아래로 import 문을 작성한다.</h3>
+<h3>2. 들여쓰기는 공백 4 개로 한다.</h3>
 
-```dart
-//function에 관한 주석
-void function(){
-    //statement에 관한 주석
-    statements
-}
-```
-<h3>7. 콤마 다음에 값이 올 경우 공백을 추가하여 가독성을 높입니다.</h3>
+<br/>
 
-```dart
-List<int> arr = [1,2,3,4];  //Bad
-List<int> arr = [1, 2, 3, 4]; //Good
-}
-```
+<h2>Naming scheme</h2>
+<h3>1. package name 은 공백 없이 전부 소문자로 작성한다.</h3>
+<h3>2. class name 은 PascalCase 로 작성한다.</h3>
+<h3>3. method name 은 camelCase 로 작성한다.</h3>
+<h3>4. variable name 은 전부 소문자 snake_case 로 작성한다.</h3>
+
+<br/>
+
+<h2>Structure</h2>
+<h3>1. 패키지는 목적별로 나누어 생성한다.</h3>
+<h3>2. Controller 에서는 별도의 비즈니스 로직을 구현하지 않는다.</h3>
+<h3>3. Controller 에서는 되도록 Entity를 참조하지 않는다.</h3>
+<h3>4. ApiResponse 형식을 공통되게 통일하여 사용한다.</h3>
+
+<br/>
+
+<h2>Test</h2>
+<h3>1. given, when, then 형식을 따른다.</h3>
+
+
 <!--EndFragment-->
 </body>
 </html>
